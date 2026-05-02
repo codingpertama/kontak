@@ -22,4 +22,4 @@ Proyek sederhana untuk belajar **slicing UI** dari tampilan kontak HP ke Flutter
 - Update tampilan list sederhana pakai `setState`.
 
 ---
-**Dibuat oleh [Nama Kamu]**
+**Dibuat oleh Rafa HIS**
